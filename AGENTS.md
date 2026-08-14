@@ -74,6 +74,7 @@ exhaustive feature catalogs.
    ```sh
    find . -path ./.git -prune -o -name '*.md' -print | sort
    find . -path ./.git -prune -o -name '*.md' -print0 | xargs -0 wc -l
+   scripts/check-markdown-index.sh
    ```
 
 6. Confirm that links resolve, front matter parses, every Markdown file is indexed,
@@ -83,6 +84,8 @@ exhaustive feature catalogs.
 
 - Adding or removing a chapter requires an `index.md` update and usually a
   `README.md` reading-order update.
+- Whenever `AGENTS.md` or `CLAUDE.md` is updated, update the other file in the
+  same change so their instructions remain synchronized.
 - Changing a repository rule requires reviewing both `AGENTS.md` and
   `CLAUDE.md`. Keep shared rules here rather than duplicating them.
 - Changing a chapter's scope requires reviewing its `related` metadata and inline

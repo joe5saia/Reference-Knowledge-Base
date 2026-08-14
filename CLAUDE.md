@@ -36,12 +36,15 @@ related:
   <while_editing>
     Keep one coherent topic per knowledge chapter. Make the smallest complete
     change. Clearly separate documented Anthropic behavior from repository
-    recommendations. Do not duplicate the rules imported from AGENTS.md.
+    recommendations. Do not duplicate the rules imported from AGENTS.md. Whenever
+    AGENTS.md or CLAUDE.md is updated, update the other file in the same change so
+    their instructions remain synchronized.
   </while_editing>
 
   <before_finishing>
     Verify front matter, links, the complete index, related-file limits, source
-    support, and the 1,000-line ceiling. Report any claim that could not be
+    support, and the 1,000-line ceiling. Run `scripts/check-markdown-index.sh` to
+    confirm Markdown files are indexed. Report any claim that could not be
     verified instead of guessing.
   </before_finishing>
 </editing_workflow>
